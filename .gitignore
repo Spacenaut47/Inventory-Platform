@@ -1,0 +1,93 @@
+# ===== .NET 9 =====
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.ncrunch*
+*.localhistory/
+*.vs/
+.vscode/
+*.dbmdl
+*.pdb
+*.cache
+*.log
+*.pidb
+*.svclog
+*.psess
+*.vsp
+*.vspx
+*.tmp
+*.bak
+
+# ASP.NET https cert
+*.pfx
+*.snk
+*.pubxml
+*.publishsettings
+
+# Secrets
+secrets.json
+appsettings.Development.json
+
+# SQLite database file
+*.db
+*.sqlite
+*.sqlite3
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# ===== Node / React =====
+# Node modules
+**/node_modules/
+
+# Build output
+**/dist/
+**/build/
+
+# Vite cache
+**/.vite/
+
+# Env files
+**/.env
+**/.env.local
+**/.env.development
+**/.env.production
+**/.env.test
+
+# Yarn / npm logs
+**/yarn.lock
+**/pnpm-lock.yaml
+**/package-lock.json
+**/npm-debug.log*
+**/yarn-error.log*
+
+# React TypeScript
+**/*.tsbuildinfo
+
+# Coverage / test output
+**/coverage/
+**/.nyc_output/
+**/test-results/
+
+# Mac and OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+**/logs/
+*.log
+
+# IDEs
+.vscode/
+*.code-workspace
+*.sw?
+
+# Global JetBrains IDE files
+.idea/
+
+# Local tooling
+*.local
